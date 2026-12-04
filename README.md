@@ -5,7 +5,7 @@ My name is Mateus Borges Rosenzweig, I am a computer engineering student at UFC
 
 ---
 
-### Linguagens e tecnologias
+### Languages and Technologies
 
 <img
   align="left"
