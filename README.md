@@ -1,7 +1,7 @@
 # Mateus Borges Rosenzweig
-**`Desenvolvedor de sistemas embarcados`**
+**`Embedded System Developer`**
 
-Me chamo Mateus Borges, sou estudante de Engenharia de Computação na UFC. Interessado em sistemas embarcados e implementação BCI e IHC.
+My name is Mateus Borges Rosenzweig, I am a computer engineering student at UFC
 
 ---
 
