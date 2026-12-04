@@ -45,7 +45,7 @@ My name is Mateus Borges Rosenzweig, I am a computer engineering student at UFC
 <br/>
 <br/>
 
-### Estatísticas
+### Statistics
 
 <img
   align="left"
